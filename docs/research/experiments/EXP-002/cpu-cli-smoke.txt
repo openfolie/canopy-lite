@@ -1,0 +1,2 @@
+As autumn approaches, leaves transform into vibrant shades of red, orange, and yellow
+[16 tokens at 24.9 tok/s; prompt 37 tokens at 49.3 tok/s on the CPU]

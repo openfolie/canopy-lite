@@ -1,0 +1,22 @@
+device=Intel(R) Graphics (ADL GT2) vendor=8086 id=4628 type=1 api=1.4.354
+driver=Intel open-source Mesa driver info=Mesa 26.1.6-1~bpo13+1 subgroup=32 range=8..32 operations=0x6ff maxStorageBufferRange=4294967295 maxComputeInvocations=1024
+f16=1 storage16=1 uniform_storage16=1 storage8=1 dot=1 packed_dot_accel=1 vulkan_memory_model=1 device_scope=1 cooperative_matrix=0 push_descriptors=1
+heap=0 bytes=12294795264 flags=0x1 budget_available=1 budget=6770655232 usage=0
+memory_type=0 heap=0 flags=0x1
+memory_type=1 heap=0 flags=0x7
+memory_type=2 heap=0 flags=0xf
+memory_type=3 heap=0 flags=0x21
+memory_type=4 heap=0 flags=0x1
+memory_type=5 heap=0 flags=0x7
+memory_type=6 heap=0 flags=0xf
+queue_family=0 flags=0x1f queues=1 timestamp_bits=36
+device=llvmpipe (LLVM 19.1.7, 256 bits) vendor=10005 id=0000 type=4 api=1.4.354
+driver=llvmpipe info=Mesa 26.1.6-1~bpo13+1 (LLVM 19.1.7) subgroup=8 range=8..8 operations=0x6ff maxStorageBufferRange=134217728 maxComputeInvocations=1024
+f16=1 storage16=1 uniform_storage16=1 storage8=1 dot=1 packed_dot_accel=0 vulkan_memory_model=1 device_scope=1 cooperative_matrix=1 push_descriptors=1
+heap=0 bytes=16393060352 flags=0x1 budget_available=1 budget=16393060352 usage=8869437440
+memory_type=0 heap=0 flags=0xf
+queue_family=0 flags=0xf queues=1 timestamp_bits=64
+cooperative_shape=8x8x8 A=0 B=0 C=0 result=0 scope=3 sat=0
+cooperative_shape=8x8x8 A=0 B=0 C=1 result=1 scope=3 sat=0
+cooperative_shape=8x8x8 A=7 B=7 C=9 result=9 scope=3 sat=0
+cooperative_shape=8x8x8 A=3 B=3 C=5 result=5 scope=3 sat=0

@@ -1,0 +1,43 @@
+headers-7fcbf6fe894f0068
+
+running 1 test
+test every_architecture_builds_from_its_header ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+passed
+architectures-b44b40ee21cd2548
+
+running 4 tests
+test batches_match_tokens_one_by_one ... ok
+test speculative_greedy_is_plain_greedy ... ok
+test taps_change_no_output ... ok
+test tree_rows_match_their_paths_alone ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.03s
+
+passed
+q4_k_matches_reference
+
+running 1 test
+test q4_k_matches_reference ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 30 filtered out; finished in 0.05s
+
+passed
+q8_0_matches_reference
+
+running 1 test
+test q8_0_matches_reference ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 30 filtered out; finished in 0.05s
+
+passed
+f32_matches_reference
+
+running 1 test
+test f32_matches_reference ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 30 filtered out; finished in 0.05s
+
+passed

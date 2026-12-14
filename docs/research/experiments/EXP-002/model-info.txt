@@ -1,0 +1,13 @@
+~/.cache/canopy-lite-research/models/qwen2.5-0.5b-instruct-q4_k_m.gguf
+  name           qwen2.5-0.5b-instruct
+  architecture   qwen2
+  size           0.46 GiB, 0.63 B parameters
+  context        32768 tokens
+  layers         24, width 896
+  weights        Q5_0    133 tensors     254.4 MiB
+                 Q8_0     13 tensors     139.3 MiB
+                 Q6_K     12 tensors      40.9 MiB
+                 Q4_K     12 tensors      28.1 MiB
+                 F32     121 tensors       0.3 MiB
+  tokenizer      gpt2 (qwen2), 151936 tokens, BOS <|endoftext|>, EOS <|im_end|>
+  chat template  2509 bytes

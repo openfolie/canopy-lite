@@ -1,0 +1,51 @@
+{
+  "reference": {
+    "backend": "CPU",
+    "logits": 151936,
+    "top_id": 25,
+    "prompt_ids": [
+      0,
+      1851,
+      8688
+    ],
+    "runner_up_id": 25802,
+    "top_margin": 0.31415653228759766,
+    "f32_sha256": "e234f997776fdf043a169de92cfec7095bf2d10e1d16118a3d1f71d5b7a16305"
+  },
+  "comparisons": [
+    {
+      "backend": "Intel(R) Graphics (ADL GT2) (Vulkan)",
+      "logits": 151936,
+      "top_id": 1786,
+      "prompt_ids": [
+        0,
+        1851,
+        8688
+      ],
+      "runner_up_id": 25,
+      "top_margin": 0.030717849731445312,
+      "f32_sha256": "83becacb5e7854a8298e1099690d2433a7c583467b6e016a3b67cff78531b007",
+      "same_top": false,
+      "mae": 0.12464739593065037,
+      "rmse": 0.15659705653739378,
+      "max_abs_error": 0.7850785255432129
+    },
+    {
+      "backend": "llama.cpp CPU",
+      "logits": 151936,
+      "top_id": 25802,
+      "prompt_ids": [
+        0,
+        1851,
+        8688
+      ],
+      "runner_up_id": 1786,
+      "top_margin": 0.1879968999999999,
+      "f32_sha256": "7262f07791bf32c1534528115c6f7764a8db0370217072ba156ea3a2e85696b5",
+      "same_top": false,
+      "mae": 0.14597695138880257,
+      "rmse": 0.1803871872611279,
+      "max_abs_error": 0.946767828833007
+    }
+  ]
+}

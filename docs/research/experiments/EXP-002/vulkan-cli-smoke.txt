@@ -1,0 +1,4 @@
+kinetic: no Vulkan kernels for some weights, expanded to f32 on the device: Q5_0 165 MiB as 961 MiB
+kinetic: the model takes 1203 MiB of the GPU, 5314 MiB left free
+As autumn approaches, leaves transform from vibrant colors to a soft, muted hue,
+[16 tokens at 13.9 tok/s; prompt 37 tokens at 96.5 tok/s on Intel(R) Graphics (ADL GT2) (Vulkan)]
