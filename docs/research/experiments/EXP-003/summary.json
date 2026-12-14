@@ -1,0 +1,1165 @@
+{
+  "timing": [
+    {
+      "workload": "decode",
+      "cores": 2,
+      "mode": "control",
+      "median_tokens_s": 23.88,
+      "trials": [
+        {
+          "trial": 1,
+          "tokens_s": 23.402,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 2139,
+          "interior_s": 5.293,
+          "interior_runtime_cores": {
+            "caller": 0.999,
+            "other": 0.0,
+            "worker": 0.999
+          },
+          "temperature_start_c": [
+            47.0
+          ],
+          "temperature_end_c": [
+            52.0
+          ],
+          "process_s": 5.611
+        },
+        {
+          "trial": 2,
+          "tokens_s": 23.889,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 2142,
+          "interior_s": 5.188,
+          "interior_runtime_cores": {
+            "caller": 0.998,
+            "other": 0.0,
+            "worker": 0.998
+          },
+          "temperature_start_c": [
+            57.0
+          ],
+          "temperature_end_c": [
+            58.0
+          ],
+          "process_s": 5.522
+        },
+        {
+          "trial": 3,
+          "tokens_s": 23.88,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 2143,
+          "interior_s": 5.193,
+          "interior_runtime_cores": {
+            "caller": 0.998,
+            "other": 0.0,
+            "worker": 0.999
+          },
+          "temperature_start_c": [
+            57.0
+          ],
+          "temperature_end_c": [
+            58.0
+          ],
+          "process_s": 5.508
+        }
+      ]
+    },
+    {
+      "workload": "decode",
+      "cores": 2,
+      "mode": "sample",
+      "median_tokens_s": 23.178,
+      "trials": [
+        {
+          "trial": 1,
+          "tokens_s": 23.453,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 2145,
+          "interior_s": 5.287,
+          "interior_runtime_cores": {
+            "caller": 0.997,
+            "other": 0.0,
+            "worker": 0.998
+          },
+          "temperature_start_c": [
+            49.0
+          ],
+          "temperature_end_c": [
+            50.0
+          ],
+          "process_s": 5.594,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 166,
+              "matrix_other": 3,
+              "caller_completion_poll": 4,
+              "pool": 6,
+              "other": 8
+            },
+            "worker": {
+              "quant_dot": 164,
+              "other": 19,
+              "pool": 1,
+              "matrix_other": 2
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.08,
+            "p95": 0.091,
+            "max": 0.123
+          }
+        },
+        {
+          "trial": 2,
+          "tokens_s": 23.178,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 2142,
+          "interior_s": 5.353,
+          "interior_runtime_cores": {
+            "caller": 0.997,
+            "other": 0.0,
+            "worker": 0.997
+          },
+          "temperature_start_c": [
+            57.0
+          ],
+          "temperature_end_c": [
+            57.0
+          ],
+          "process_s": 5.684,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 152,
+              "other": 12,
+              "pool": 16,
+              "matrix_other": 5
+            },
+            "worker": {
+              "quant_dot": 162,
+              "other": 21,
+              "matrix_other": 1
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.08,
+            "p95": 0.092,
+            "max": 0.106
+          }
+        },
+        {
+          "trial": 3,
+          "tokens_s": 22.93,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 2142,
+          "interior_s": 5.413,
+          "interior_runtime_cores": {
+            "caller": 0.998,
+            "other": 0.0,
+            "worker": 0.998
+          },
+          "temperature_start_c": [
+            58.0
+          ],
+          "temperature_end_c": [
+            58.0
+          ],
+          "process_s": 5.716,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 155,
+              "pool": 14,
+              "other": 11,
+              "caller_completion_poll": 1,
+              "attention": 1,
+              "matrix_other": 4
+            },
+            "worker": {
+              "quant_dot": 153,
+              "other": 30,
+              "pool": 2,
+              "matrix_other": 1
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.08,
+            "p95": 0.09,
+            "max": 0.114
+          }
+        }
+      ]
+    },
+    {
+      "workload": "decode",
+      "cores": 10,
+      "mode": "control",
+      "median_tokens_s": 39.626,
+      "trials": [
+        {
+          "trial": 1,
+          "tokens_s": 40.418,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 4771,
+          "interior_s": 2.967,
+          "interior_runtime_cores": {
+            "caller": 0.992,
+            "other": 0.0,
+            "worker": 8.735
+          },
+          "temperature_start_c": [
+            50.0
+          ],
+          "temperature_end_c": [
+            53.0
+          ],
+          "process_s": 3.331
+        },
+        {
+          "trial": 2,
+          "tokens_s": 39.626,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 5079,
+          "interior_s": 3.015,
+          "interior_runtime_cores": {
+            "caller": 0.987,
+            "other": 0.0,
+            "worker": 8.74
+          },
+          "temperature_start_c": [
+            59.0
+          ],
+          "temperature_end_c": [
+            57.0
+          ],
+          "process_s": 3.412
+        },
+        {
+          "trial": 3,
+          "tokens_s": 38.256,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 4725,
+          "interior_s": 3.135,
+          "interior_runtime_cores": {
+            "caller": 0.99,
+            "other": 0.0,
+            "worker": 8.852
+          },
+          "temperature_start_c": [
+            58.0
+          ],
+          "temperature_end_c": [
+            58.0
+          ],
+          "process_s": 3.522
+        }
+      ]
+    },
+    {
+      "workload": "decode",
+      "cores": 10,
+      "mode": "sample",
+      "median_tokens_s": 39.07,
+      "trials": [
+        {
+          "trial": 1,
+          "tokens_s": 39.53,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 4716,
+          "interior_s": 3.027,
+          "interior_runtime_cores": {
+            "caller": 0.98,
+            "other": 0.0,
+            "worker": 8.597
+          },
+          "temperature_start_c": [
+            53.0
+          ],
+          "temperature_end_c": [
+            55.0
+          ],
+          "process_s": 3.414,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 80,
+              "other": 10,
+              "pool": 5,
+              "caller_completion_poll": 7,
+              "attention": 1
+            },
+            "worker": {
+              "other": 23,
+              "quant_dot": 75,
+              "yield": 4,
+              "matrix_other": 1
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.094,
+            "p95": 0.24,
+            "max": 3.652
+          }
+        },
+        {
+          "trial": 2,
+          "tokens_s": 39.07,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 4752,
+          "interior_s": 3.064,
+          "interior_runtime_cores": {
+            "caller": 0.995,
+            "other": 0.0,
+            "worker": 8.76
+          },
+          "temperature_start_c": [
+            57.0
+          ],
+          "temperature_end_c": [
+            59.0
+          ],
+          "process_s": 3.453,
+          "sample_counts": {
+            "caller": {
+              "other": 7,
+              "quant_dot": 79,
+              "caller_completion_poll": 6,
+              "attention": 1,
+              "matrix_other": 3,
+              "pool": 8
+            },
+            "worker": {
+              "other": 32,
+              "quant_dot": 60,
+              "non-R": 1,
+              "yield": 8,
+              "matrix_other": 1,
+              "pool": 1
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.083,
+            "p95": 0.252,
+            "max": 5.664
+          }
+        },
+        {
+          "trial": 3,
+          "tokens_s": 26.247,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 4641,
+          "interior_s": 4.656,
+          "interior_runtime_cores": {
+            "caller": 0.924,
+            "other": 0.0,
+            "worker": 7.365
+          },
+          "temperature_start_c": [
+            58.0
+          ],
+          "temperature_end_c": [
+            61.0
+          ],
+          "process_s": 5.062,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 105,
+              "other": 12,
+              "caller_completion_poll": 20,
+              "yield": 4,
+              "matrix_other": 5,
+              "pool": 3,
+              "attention": 1
+            },
+            "worker": {
+              "quant_dot": 93,
+              "other": 32,
+              "matrix_other": 2,
+              "yield": 20,
+              "non-R": 3
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.127,
+            "p95": 2.206,
+            "max": 40.619
+          }
+        }
+      ]
+    },
+    {
+      "workload": "prefill",
+      "cores": 2,
+      "mode": "control",
+      "median_tokens_s": 94.195,
+      "trials": [
+        {
+          "trial": 1,
+          "tokens_s": 94.195,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 41454,
+          "interior_s": 5.255,
+          "interior_runtime_cores": {
+            "caller": 0.999,
+            "other": 0.0,
+            "worker": 0.999
+          },
+          "temperature_start_c": [
+            55.0
+          ],
+          "temperature_end_c": [
+            53.0
+          ],
+          "process_s": 5.516
+        },
+        {
+          "trial": 2,
+          "tokens_s": 95.677,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 41049,
+          "interior_s": 5.172,
+          "interior_runtime_cores": {
+            "caller": 0.998,
+            "other": 0.0,
+            "worker": 0.999
+          },
+          "temperature_start_c": [
+            55.0
+          ],
+          "temperature_end_c": [
+            57.0
+          ],
+          "process_s": 5.431
+        },
+        {
+          "trial": 3,
+          "tokens_s": 88.472,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 41038,
+          "interior_s": 5.606,
+          "interior_runtime_cores": {
+            "caller": 0.998,
+            "other": 0.0,
+            "worker": 0.998
+          },
+          "temperature_start_c": [
+            61.0
+          ],
+          "temperature_end_c": [
+            61.0
+          ],
+          "process_s": 5.868
+        }
+      ]
+    },
+    {
+      "workload": "prefill",
+      "cores": 2,
+      "mode": "sample",
+      "median_tokens_s": 91.871,
+      "trials": [
+        {
+          "trial": 1,
+          "tokens_s": 91.871,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 42404,
+          "interior_s": 5.399,
+          "interior_runtime_cores": {
+            "caller": 0.997,
+            "other": 0.0,
+            "worker": 0.998
+          },
+          "temperature_start_c": [
+            53.0
+          ],
+          "temperature_end_c": [
+            53.0
+          ],
+          "process_s": 5.647,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 150,
+              "other": 29,
+              "matrix_other": 3,
+              "pool": 5,
+              "attention": 1
+            },
+            "worker": {
+              "quant_dot": 139,
+              "pool": 7,
+              "other": 37,
+              "matrix_other": 3,
+              "yield": 1
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.075,
+            "p95": 0.085,
+            "max": 0.533
+          }
+        },
+        {
+          "trial": 2,
+          "tokens_s": 93.515,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 40956,
+          "interior_s": 5.301,
+          "interior_runtime_cores": {
+            "caller": 0.997,
+            "other": 0.0,
+            "worker": 0.998
+          },
+          "temperature_start_c": [
+            59.0
+          ],
+          "temperature_end_c": [
+            55.0
+          ],
+          "process_s": 5.549,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 144,
+              "matrix_other": 7,
+              "other": 20,
+              "pool": 9
+            },
+            "worker": {
+              "quant_dot": 139,
+              "other": 26,
+              "pool": 11,
+              "matrix_other": 3
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.075,
+            "p95": 0.084,
+            "max": 0.449
+          }
+        },
+        {
+          "trial": 3,
+          "tokens_s": 85.548,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 41016,
+          "interior_s": 5.81,
+          "interior_runtime_cores": {
+            "caller": 0.996,
+            "other": 0.0,
+            "worker": 0.996
+          },
+          "temperature_start_c": [
+            61.0
+          ],
+          "temperature_end_c": [
+            61.0
+          ],
+          "process_s": 6.06,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 148,
+              "matrix_other": 4,
+              "other": 32,
+              "pool": 13
+            },
+            "worker": {
+              "quant_dot": 151,
+              "other": 27,
+              "matrix_other": 4,
+              "pool": 12,
+              "yield": 2
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.079,
+            "p95": 0.19,
+            "max": 4.095
+          }
+        }
+      ]
+    },
+    {
+      "workload": "prefill",
+      "cores": 10,
+      "mode": "control",
+      "median_tokens_s": 190.334,
+      "trials": [
+        {
+          "trial": 1,
+          "tokens_s": 191.465,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 47496,
+          "interior_s": 2.445,
+          "interior_runtime_cores": {
+            "caller": 0.998,
+            "other": 0.0,
+            "worker": 8.82
+          },
+          "temperature_start_c": [
+            53.0
+          ],
+          "temperature_end_c": [
+            53.0
+          ],
+          "process_s": 2.803
+        },
+        {
+          "trial": 2,
+          "tokens_s": 190.334,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 49958,
+          "interior_s": 2.455,
+          "interior_runtime_cores": {
+            "caller": 0.987,
+            "other": 0.0,
+            "worker": 8.697
+          },
+          "temperature_start_c": [
+            59.0
+          ],
+          "temperature_end_c": [
+            59.0
+          ],
+          "process_s": 2.825
+        },
+        {
+          "trial": 3,
+          "tokens_s": 168.031,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 47373,
+          "interior_s": 2.8,
+          "interior_runtime_cores": {
+            "caller": 0.933,
+            "other": 0.0,
+            "worker": 7.975
+          },
+          "temperature_start_c": [
+            61.0
+          ],
+          "temperature_end_c": [
+            66.0
+          ],
+          "process_s": 3.195
+        }
+      ]
+    },
+    {
+      "workload": "prefill",
+      "cores": 10,
+      "mode": "sample",
+      "median_tokens_s": 187.767,
+      "trials": [
+        {
+          "trial": 1,
+          "tokens_s": 189.426,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 49478,
+          "interior_s": 2.481,
+          "interior_runtime_cores": {
+            "caller": 0.988,
+            "other": 0.0,
+            "worker": 8.691
+          },
+          "temperature_start_c": [
+            53.0
+          ],
+          "temperature_end_c": [
+            57.0
+          ],
+          "process_s": 2.825,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 63,
+              "other": 16,
+              "matrix_other": 2,
+              "caller_completion_poll": 1,
+              "pool": 1
+            },
+            "worker": {
+              "quant_dot": 57,
+              "other": 20,
+              "matrix_other": 3,
+              "yield": 2,
+              "pool": 1
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.058,
+            "p95": 0.211,
+            "max": 7.938
+          }
+        },
+        {
+          "trial": 2,
+          "tokens_s": 187.767,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 48975,
+          "interior_s": 2.505,
+          "interior_runtime_cores": {
+            "caller": 0.992,
+            "other": 0.0,
+            "worker": 8.705
+          },
+          "temperature_start_c": [
+            58.0
+          ],
+          "temperature_end_c": [
+            59.0
+          ],
+          "process_s": 2.848,
+          "sample_counts": {
+            "caller": {
+              "quant_dot": 58,
+              "matrix_other": 4,
+              "other": 15,
+              "yield": 1,
+              "pool": 3,
+              "caller_completion_poll": 2
+            },
+            "worker": {
+              "quant_dot": 57,
+              "yield": 1,
+              "other": 21,
+              "matrix_other": 2,
+              "pool": 1
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.059,
+            "p95": 0.178,
+            "max": 6.703
+          }
+        },
+        {
+          "trial": 3,
+          "tokens_s": 166.478,
+          "same_ids": true,
+          "within_phase_storage_bytes": 0,
+          "within_phase_major_faults": 0,
+          "within_phase_minor_faults": 51581,
+          "interior_s": 2.83,
+          "interior_runtime_cores": {
+            "caller": 0.988,
+            "other": 0.0,
+            "worker": 8.322
+          },
+          "temperature_start_c": [
+            66.0
+          ],
+          "temperature_end_c": [
+            67.0
+          ],
+          "process_s": 3.221,
+          "sample_counts": {
+            "caller": {
+              "matrix_other": 4,
+              "caller_completion_poll": 5,
+              "quant_dot": 62,
+              "other": 19,
+              "pool": 2,
+              "yield": 1
+            },
+            "worker": {
+              "other": 19,
+              "quant_dot": 61,
+              "pool": 3,
+              "yield": 7,
+              "matrix_other": 2,
+              "non-R": 1
+            }
+          },
+          "interrupt_resume_ms": {
+            "median": 0.067,
+            "p95": 1.235,
+            "max": 7.371
+          }
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "workload": "decode",
+      "cores": 2,
+      "role": "caller",
+      "counts": {
+        "quant_dot": 473,
+        "pool": 36,
+        "other": 31,
+        "matrix_other": 12,
+        "caller_completion_poll": 5,
+        "attention": 1
+      },
+      "quant_formats": {
+        "Q5_0": 307,
+        "Q8_0": 113,
+        "Q6_K": 30,
+        "Q4_K": 20,
+        "other": 3
+      },
+      "symbols": {
+        "kinetic_cpu::kdot::avx2_legacy::q5_0": 307,
+        "kinetic_cpu::kdot::avx2::q8_0_impl": 112,
+        "kinetic_cpu::pool::Pool::run": 34,
+        "kinetic_cpu::kdot::avx2::q6_k_impl": 30,
+        "kinetic_cpu::kdot::avx2::q4_k_impl": 20,
+        "kinetic_cpu::matmul::matmul_many::{{closure}}": 11,
+        "_dl_mcount_wrapper": 6,
+        "kinetic_cpu::pool::for_each_chunk::{{closure}}": 6,
+        "<kinetic_models::model::Model as kinetic_models::speculative::target::Target>::greedy": 4,
+        "kinetic_cpu::ops::avx2::dot_rows": 3,
+        "kinetic_cpu::q8k::simd::quantize_block": 3,
+        "core::ops::function::FnOnce::call_once": 3,
+        "f32subf64x": 3,
+        "kinetic_quant::matrix::Matrix::row_bytes": 3,
+        "kinetic_cpu::q8k::Q8K::block": 2,
+        "kinetic_cpu::matmul::matmul_many": 1,
+        "kinetic_cpu::kdot::avx2_low_bit::walk::{{closure}}": 1,
+        "__default_morecore": 1,
+        "kinetic_quant::types::TensorType::block_bytes": 1,
+        "kinetic_cpu::kdot::kernel32": 1,
+        "kinetic_cpu::kdot::avx2::q8_0": 1,
+        "timer_settime": 1,
+        "kinetic_cpu::kdot::kernel": 1,
+        "kinetic_cpu::q8k::Q8K::quantize": 1,
+        "kinetic_cpu::pool::for_each": 1,
+        "kinetic_models::blocks::attention::Attention::prepare": 1
+      }
+    },
+    {
+      "workload": "decode",
+      "cores": 2,
+      "role": "worker",
+      "counts": {
+        "quant_dot": 479,
+        "other": 70,
+        "matrix_other": 4,
+        "pool": 3
+      },
+      "quant_formats": {
+        "Q5_0": 313,
+        "Q8_0": 109,
+        "Q6_K": 30,
+        "Q4_K": 26,
+        "other": 1
+      },
+      "symbols": {
+        "kinetic_cpu::kdot::avx2_legacy::q5_0": 313,
+        "kinetic_cpu::kdot::avx2::q8_0_impl": 107,
+        "std::sys::backtrace::__rust_begin_short_backtrace": 45,
+        "kinetic_cpu::kdot::avx2::q6_k_impl": 30,
+        "kinetic_cpu::kdot::avx2::q4_k_impl": 26,
+        "kinetic_cpu::ops::avx2::dot_rows": 9,
+        "kinetic_cpu::matmul::matmul_many::{{closure}}": 4,
+        "kinetic_quant::matrix::Matrix::row_bytes": 3,
+        "kinetic_cpu::q8k::Q8K::block": 3,
+        "kinetic_cpu::pool::for_each_chunk::{{closure}}": 3,
+        "f32subf64x": 3,
+        "kinetic_cpu::ops::avx2::axpy_rows": 3,
+        "core::ops::function::FnOnce::call_once": 2,
+        "kinetic_cpu::kdot::avx2::q8_0": 2,
+        "core::array::<impl [T; N]>::map": 1,
+        "kinetic_cpu::kdot::avx2_low_bit::walk::{{closure}}": 1,
+        "kinetic_quant::types::TensorType::block_bytes": 1
+      }
+    },
+    {
+      "workload": "decode",
+      "cores": 10,
+      "role": "caller",
+      "counts": {
+        "quant_dot": 264,
+        "caller_completion_poll": 33,
+        "other": 29,
+        "pool": 16,
+        "matrix_other": 8,
+        "yield": 4,
+        "attention": 3
+      },
+      "quant_formats": {
+        "Q5_0": 148,
+        "Q8_0": 91,
+        "Q6_K": 14,
+        "Q4_K": 11
+      },
+      "symbols": {
+        "kinetic_cpu::kdot::avx2_legacy::q5_0": 148,
+        "kinetic_cpu::kdot::avx2::q8_0_impl": 90,
+        "kinetic_cpu::pool::Pool::run": 46,
+        "kinetic_cpu::kdot::avx2::q6_k_impl": 14,
+        "kinetic_cpu::kdot::avx2::q4_k_impl": 11,
+        "kinetic_cpu::matmul::matmul_many::{{closure}}": 8,
+        "kinetic_cpu::q8k::simd::quantize_block": 6,
+        "_dl_mcount_wrapper": 4,
+        "__sched_yield": 4,
+        "kinetic_cpu::pool::for_each_chunk::{{closure}}": 3,
+        "<kinetic_models::model::Model as kinetic_models::speculative::target::Target>::greedy": 2,
+        "core::ops::function::FnOnce::call_once": 2,
+        "kinetic_quant::matrix::Matrix::row_bytes": 2,
+        "kinetic_cpu::q8::Q8::quantize": 2,
+        "__libc_free": 2,
+        "f32subf64x": 2,
+        "kinetic_cpu::q8k::Q8K::block": 1,
+        "malloc": 1,
+        "kinetic_cpu::ops::avx2::dot_rows": 1,
+        "kinetic_models::blocks::attention::Attention::prepare": 1,
+        "kinetic_models::blocks::attention::Attention::mix": 1,
+        "kinetic_cpu::kdot::avx2::q8_0": 1,
+        "kinetic_models::blocks::attention::Attention::project": 1,
+        "kinetic_quant::dequant::half": 1,
+        "core::array::<impl [T; N]>::map": 1,
+        "syscall": 1,
+        "kinetic_cpu::ops::avx2::axpy_rows": 1
+      }
+    },
+    {
+      "workload": "decode",
+      "cores": 10,
+      "role": "worker",
+      "counts": {
+        "quant_dot": 228,
+        "other": 87,
+        "yield": 32,
+        "matrix_other": 4,
+        "non-R": 4,
+        "pool": 1
+      },
+      "quant_formats": {
+        "Q5_0": 138,
+        "Q8_0": 65,
+        "Q6_K": 15,
+        "Q4_K": 10
+      },
+      "symbols": {
+        "kinetic_cpu::kdot::avx2_legacy::q5_0": 138,
+        "std::sys::backtrace::__rust_begin_short_backtrace": 78,
+        "kinetic_cpu::kdot::avx2::q8_0_impl": 64,
+        "__sched_yield": 32,
+        "kinetic_cpu::kdot::avx2::q6_k_impl": 15,
+        "kinetic_cpu::kdot::avx2::q4_k_impl": 10,
+        "kinetic_cpu::matmul::matmul_many::{{closure}}": 4,
+        "kinetic_quant::matrix::Matrix::row_bytes": 3,
+        "kinetic_cpu::ops::avx2::axpy_rows": 2,
+        "core::ops::function::FnOnce::call_once": 1,
+        "kinetic_cpu::q8k::Q8K::block": 1,
+        "kinetic_cpu::pool::for_each_chunk::{{closure}}": 1,
+        "syscall": 1,
+        "kinetic_cpu::kdot::avx2::q8_0": 1,
+        "kinetic_cpu::ops::avx2::dot_rows": 1
+      }
+    },
+    {
+      "workload": "prefill",
+      "cores": 2,
+      "role": "caller",
+      "counts": {
+        "quant_dot": 442,
+        "other": 81,
+        "pool": 27,
+        "matrix_other": 14,
+        "attention": 1
+      },
+      "quant_formats": {
+        "other": 226,
+        "Q5_0": 213,
+        "Q8_0": 3
+      },
+      "symbols": {
+        "kinetic_cpu::kdot::unpack32::q5_0": 213,
+        "kinetic_cpu::kdot::avx2_tile::tile32": 160,
+        "kinetic_cpu::kdot::avx2_tile::tiles": 54,
+        "kinetic_cpu::pool::for_each_chunk::{{closure}}": 21,
+        "kinetic_cpu::ops::avx2::axpy_rows": 18,
+        "kinetic_cpu::ops::avx2::dots": 16,
+        "kinetic_cpu::matmul::matmul_many::{{closure}}": 14,
+        "f32subf64x": 13,
+        "_dl_mcount_wrapper": 11,
+        "kinetic_cpu::kdot::half": 8,
+        "kinetic_cpu::q8k::simd::quantize_block": 6,
+        "kinetic_cpu::pool::map::{{closure}}": 6,
+        "core::ops::function::FnOnce::call_once": 5,
+        "kinetic_cpu::kdot::avx2::q8_0_impl": 3,
+        "__default_morecore": 2,
+        "kinetic_cpu::q8::Q8::quantize": 2,
+        "kinetic_cpu::kdot::avx2_tile::unpack_q6_k": 2,
+        "kinetic_cpu::kdot::avx2_tile::unpack_q4_k": 1,
+        "kinetic_models::blocks::attention::Attention::project": 1,
+        "kinetic_quant::matrix::Matrix::row_bytes": 1,
+        "kinetic_cpu::q8k::Q8K::quantize": 1,
+        "kinetic_cpu::ops::avx2::dot_rows": 1,
+        "kinetic_cpu::kdot::avx2_tile::tile_q8_0": 1,
+        "kinetic_quant::types::TensorType::block_bytes": 1,
+        "brk": 1,
+        "kinetic_quant::dequant::half": 1,
+        "malloc": 1,
+        "timer_settime": 1
+      }
+    },
+    {
+      "workload": "prefill",
+      "cores": 2,
+      "role": "worker",
+      "counts": {
+        "quant_dot": 429,
+        "other": 90,
+        "pool": 30,
+        "matrix_other": 10,
+        "yield": 3
+      },
+      "quant_formats": {
+        "Q5_0": 233,
+        "other": 191,
+        "Q8_0": 5
+      },
+      "symbols": {
+        "kinetic_cpu::kdot::unpack32::q5_0": 233,
+        "kinetic_cpu::kdot::avx2_tile::tile32": 128,
+        "kinetic_cpu::kdot::avx2_tile::tiles": 45,
+        "kinetic_cpu::pool::for_each_chunk::{{closure}}": 26,
+        "kinetic_cpu::ops::avx2::dots": 25,
+        "core::ops::function::FnOnce::call_once": 14,
+        "kinetic_cpu::kdot::half": 13,
+        "f32subf64x": 13,
+        "kinetic_cpu::matmul::matmul_many::{{closure}}": 10,
+        "kinetic_cpu::ops::avx2::axpy_rows": 9,
+        "_dl_mcount_wrapper": 8,
+        "std::sys::backtrace::__rust_begin_short_backtrace": 8,
+        "kinetic_cpu::kdot::avx2::q8_0_impl": 5,
+        "kinetic_cpu::ops::avx2::dot_rows": 4,
+        "kinetic_cpu::pool::map::{{closure}}": 4,
+        "__sched_yield": 3,
+        "kinetic_cpu::q8k::simd::quantize_block": 3,
+        "kinetic_cpu::kdot::avx2_tile::unpack_q6_k": 2,
+        "malloc": 2,
+        "kinetic_cpu::kdot::avx2_tile::unpack_q4_k": 2,
+        "__default_morecore": 1,
+        "kinetic_quant::matrix::Matrix::row_bytes": 1,
+        "__libc_free": 1,
+        "kinetic_quant::types::TensorType::block_bytes": 1,
+        "kinetic_cpu::kdot::avx2_tile::tile_q8_0": 1
+      }
+    },
+    {
+      "workload": "prefill",
+      "cores": 10,
+      "role": "caller",
+      "counts": {
+        "quant_dot": 183,
+        "other": 50,
+        "matrix_other": 10,
+        "caller_completion_poll": 8,
+        "pool": 6,
+        "yield": 2
+      },
+      "quant_formats": {
+        "other": 120,
+        "Q5_0": 58,
+        "Q8_0": 5
+      },
+      "symbols": {
+        "kinetic_cpu::kdot::avx2_tile::tile32": 82,
+        "kinetic_cpu::kdot::unpack32::q5_0": 58,
+        "kinetic_cpu::kdot::avx2_tile::tiles": 33,
+        "_dl_mcount_wrapper": 16,
+        "kinetic_cpu::matmul::matmul_many::{{closure}}": 10,
+        "kinetic_cpu::ops::avx2::dots": 9,
+        "kinetic_cpu::pool::Pool::run": 8,
+        "kinetic_cpu::q8k::simd::quantize_block": 7,
+        "f32subf64x": 6,
+        "kinetic_cpu::kdot::avx2::q8_0_impl": 5,
+        "kinetic_cpu::ops::avx2::axpy_rows": 5,
+        "kinetic_cpu::kdot::half": 4,
+        "kinetic_cpu::pool::for_each_chunk::{{closure}}": 4,
+        "__default_morecore": 3,
+        "core::ops::function::FnOnce::call_once": 3,
+        "__sched_yield": 2,
+        "kinetic_cpu::pool::map::{{closure}}": 2,
+        "kinetic_cpu::kdot::avx2_tile::tile_q8_0": 1,
+        "brk": 1
+      }
+    },
+    {
+      "workload": "prefill",
+      "cores": 10,
+      "role": "worker",
+      "counts": {
+        "quant_dot": 175,
+        "other": 60,
+        "yield": 10,
+        "matrix_other": 7,
+        "pool": 5,
+        "non-R": 1
+      },
+      "quant_formats": {
+        "other": 105,
+        "Q5_0": 68,
+        "Q8_0": 2
+      },
+      "symbols": {
+        "kinetic_cpu::kdot::avx2_tile::tile32": 74,
+        "kinetic_cpu::kdot::unpack32::q5_0": 68,
+        "std::sys::backtrace::__rust_begin_short_backtrace": 31,
+        "kinetic_cpu::kdot::avx2_tile::tiles": 24,
+        "kinetic_cpu::ops::avx2::dots": 10,
+        "__sched_yield": 10,
+        "kinetic_cpu::matmul::matmul_many::{{closure}}": 7,
+        "kinetic_cpu::ops::avx2::axpy_rows": 7,
+        "kinetic_cpu::kdot::half": 5,
+        "f32subf64x": 5,
+        "kinetic_cpu::pool::for_each_chunk::{{closure}}": 3,
+        "kinetic_cpu::kdot::avx2::q8_0_impl": 2,
+        "kinetic_cpu::ops::avx2::dot_rows": 2,
+        "kinetic_cpu::pool::map::{{closure}}": 2,
+        "kinetic_cpu::kdot::avx2_tile::unpack_q4_k": 2,
+        "kinetic_cpu::q8::Q8::quantize": 1,
+        "syscall": 1,
+        "core::ops::function::FnOnce::call_once": 1,
+        "_dl_mcount_wrapper": 1,
+        "kinetic_cpu::q8k::simd::quantize_block": 1
+      }
+    }
+  ]
+}

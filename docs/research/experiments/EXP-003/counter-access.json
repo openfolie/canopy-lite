@@ -1,0 +1,1 @@
+{"perf_event_paranoid": 3, "events": {"user_thread_clock": "EACCES", "user_cycles": "EACCES", "user_instructions": "EACCES", "imc0_data_read": "EACCES"}}
