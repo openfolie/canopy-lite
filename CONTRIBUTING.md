@@ -132,5 +132,5 @@ code; we only ask that the history read as a record of the change itself.
 
 ## License
 
-Kinetic is licensed under the [Apache License 2.0](LICENSE). Contributions
+Canopy Lite is licensed under the [Apache License 2.0](LICENSE). Contributions
 are accepted under the same license.
