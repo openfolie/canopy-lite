@@ -1,0 +1,125 @@
+{
+  "header_bytes": 5947741,
+  "file_bytes": 491400032,
+  "totals": {
+    "tensor_payload_bytes": 485452288,
+    "matrix_bytes": 391573504,
+    "matrix_macs": 493961216,
+    "embedding_payload_bytes": 93592576,
+    "embedding_row_bytes": 616,
+    "norm_and_bias_bytes": 286208,
+    "logical_weight_bytes": 391860328
+  },
+  "matrices": [
+    {
+      "role": "attn_k.weight",
+      "format": "Q5_0",
+      "shape_cols_rows": [
+        896,
+        128
+      ],
+      "count": 24,
+      "bytes": 1892352,
+      "macs": 2752512
+    },
+    {
+      "role": "attn_output.weight",
+      "format": "Q5_0",
+      "shape_cols_rows": [
+        896,
+        896
+      ],
+      "count": 24,
+      "bytes": 13246464,
+      "macs": 19267584
+    },
+    {
+      "role": "attn_q.weight",
+      "format": "Q5_0",
+      "shape_cols_rows": [
+        896,
+        896
+      ],
+      "count": 24,
+      "bytes": 13246464,
+      "macs": 19267584
+    },
+    {
+      "role": "attn_v.weight",
+      "format": "Q5_0",
+      "shape_cols_rows": [
+        896,
+        128
+      ],
+      "count": 12,
+      "bytes": 946176,
+      "macs": 1376256
+    },
+    {
+      "role": "attn_v.weight",
+      "format": "Q8_0",
+      "shape_cols_rows": [
+        896,
+        128
+      ],
+      "count": 12,
+      "bytes": 1462272,
+      "macs": 1376256
+    },
+    {
+      "role": "ffn_down.weight",
+      "format": "Q4_K",
+      "shape_cols_rows": [
+        4864,
+        896
+      ],
+      "count": 12,
+      "bytes": 29417472,
+      "macs": 52297728
+    },
+    {
+      "role": "ffn_down.weight",
+      "format": "Q6_K",
+      "shape_cols_rows": [
+        4864,
+        896
+      ],
+      "count": 12,
+      "bytes": 42900480,
+      "macs": 52297728
+    },
+    {
+      "role": "ffn_gate.weight",
+      "format": "Q5_0",
+      "shape_cols_rows": [
+        896,
+        4864
+      ],
+      "count": 24,
+      "bytes": 71909376,
+      "macs": 104595456
+    },
+    {
+      "role": "ffn_up.weight",
+      "format": "Q5_0",
+      "shape_cols_rows": [
+        896,
+        4864
+      ],
+      "count": 24,
+      "bytes": 71909376,
+      "macs": 104595456
+    },
+    {
+      "role": "output.weight",
+      "format": "Q8_0",
+      "shape_cols_rows": [
+        896,
+        151936
+      ],
+      "count": 1,
+      "bytes": 144643072,
+      "macs": 136134656
+    }
+  ]
+}
