@@ -223,6 +223,40 @@ fn q4_0_matches_dequantized_dot() {
     check::<Q8>(TensorType::Q4_0);
 }
 
+#[cfg(target_arch = "x86_64")]
+#[test]
+fn q5_0_vnni_matches_avx2_for_every_chunk_tail() {
+    if !avx2::available() || !is_x86_feature_detected!("avxvnni") {
+        return;
+    }
+    let ty = TensorType::Q5_0;
+    let decode = kernel32(ty).unwrap();
+    // The multi-vector entry point keeps the original AVX2 implementation.
+    let reference = kernel32_n::<1>(ty).unwrap();
+    let mut rng = Lcg(413);
+    for blocks in 1..=16 {
+        let mixed: Vec<_> = (0..blocks * 32).map(|_| rng.next() as i8).collect();
+        for qs in [mixed, vec![i8::MIN; blocks * 32], vec![i8::MAX; blocks * 32]] {
+            let sums = qs
+                .chunks_exact(32)
+                .map(|block| block.iter().map(|&v| i16::from(v)).sum())
+                .collect();
+            let x = Q8 {
+                d: vec![0.125; blocks],
+                qs,
+                sums,
+            };
+            for row in [
+                random_row(ty, blocks, &mut rng),
+                extreme_row(ty, blocks, &mut rng),
+            ] {
+                let want = reference(&row, [&x])[0];
+                assert_eq!(decode(&row, &x).to_bits(), want.to_bits(), "{blocks} blocks");
+            }
+        }
+    }
+}
+
 #[test]
 fn pq2_0_matches_dequantized_dot() {
     check::<Q8K>(TensorType::PQ2_0);

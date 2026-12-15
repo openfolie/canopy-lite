@@ -14,7 +14,10 @@ pub fn kernel(ty: TensorType) -> Option<DotFn<Q8>> {
     // confirmed the target features the implementations are compiled for.
     Some(match ty {
         TensorType::Q4_1 => |row, x| unsafe { q4_1::<1>(row, [x])[0] },
-        TensorType::Q5_0 => |row, x| unsafe { q5_0::<1>(row, [x])[0] },
+        TensorType::Q5_0 if is_x86_feature_detected!("avxvnni") => {
+            |row, x| unsafe { q5_0_vnni(row, x) }
+        }
+        TensorType::Q5_0 => |row, x| unsafe { q5_0::<1, false>(row, [x])[0] },
         TensorType::Q5_1 => |row, x| unsafe { q5_1::<1>(row, [x])[0] },
         TensorType::IQ4NL => |row, x| unsafe { iq4_nl::<1>(row, [x])[0] },
         TensorType::MXFP4 => |row, x| unsafe { mxfp4::<1>(row, [x])[0] },
@@ -26,7 +29,7 @@ pub fn kernel_n<const N: usize>(ty: TensorType) -> Option<DotNFn<Q8, N>> {
     // SAFETY (each closure): as in `kernel`.
     Some(match ty {
         TensorType::Q4_1 => |row, xs| unsafe { q4_1::<N>(row, xs) },
-        TensorType::Q5_0 => |row, xs| unsafe { q5_0::<N>(row, xs) },
+        TensorType::Q5_0 => |row, xs| unsafe { q5_0::<N, false>(row, xs) },
         TensorType::Q5_1 => |row, xs| unsafe { q5_1::<N>(row, xs) },
         TensorType::IQ4NL => |row, xs| unsafe { iq4_nl::<N>(row, xs) },
         TensorType::MXFP4 => |row, xs| unsafe { mxfp4::<N>(row, xs) },
@@ -190,9 +193,16 @@ unsafe fn q5_1<const N: usize>(row: &[u8], xs: [&Q8; N]) -> [f32; N] {
     )
 }
 
+#[target_feature(enable = "avx2,fma,f16c,avxvnni")]
+unsafe fn q5_0_vnni(row: &[u8], x: &Q8) -> f32 {
+    q5_0::<1, true>(row, [x])[0]
+}
+
 // Q5_0 stores q + 16; the 16 leaves through the block sum, in lane 0.
+// SAFETY: only q5_0_vnni can select VNNI, after the dispatch feature check.
+#[inline]
 #[target_feature(enable = "avx2,fma,f16c")]
-unsafe fn q5_0<const N: usize>(row: &[u8], xs: [&Q8; N]) -> [f32; N] {
+unsafe fn q5_0<const N: usize, const VNNI: bool>(row: &[u8], xs: [&Q8; N]) -> [f32; N] {
     walk::<N, false, _>(
         row,
         xs,
@@ -203,8 +213,16 @@ unsafe fn q5_0<const N: usize>(row: &[u8], xs: [&Q8; N]) -> [f32; N] {
         },
         |b| _mm256_or_si256(nibbles(&b[6..]), fifth_bits(&b[2..6])),
         |w, x, k| {
-            let offset = _mm256_setr_epi32(16 * x.sums[k] as i32, 0, 0, 0, 0, 0, 0, 0);
-            _mm256_sub_epi32(unsigned_dot(w, x, k), offset)
+            let offset = 16 * x.sums[k] as i32;
+            if VNNI {
+                // Each unsigned weight is <= 31, so even the AVX2 pairwise
+                // sums fit in i16 (2 * 31 * 128). Both paths are exact.
+                let bias = _mm256_setr_epi32(-offset, 0, 0, 0, 0, 0, 0, 0);
+                _mm256_dpbusd_avx_epi32(bias, w, load_i8(&x.qs[32 * k..]))
+            } else {
+                let bias = _mm256_setr_epi32(offset, 0, 0, 0, 0, 0, 0, 0);
+                _mm256_sub_epi32(unsigned_dot(w, x, k), bias)
+            }
         },
     )
 }
