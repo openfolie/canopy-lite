@@ -1,0 +1,54 @@
+{"time_unix_s": 1797287335.4362414, "ac": 1, "mem_available_kib": 9187020, "swap_used_kib": 0, "swap_in_pages": 0, "swap_out_pages": 0, "memory_psi": ["some avg10=0.00 avg60=0.00 avg300=0.00 total=497", "full avg10=0.00 avg60=0.00 avg300=0.00 total=448"], "package_millicelsius": [60000], "package_throttle_count": 0, "snapshot_cpu_mhz": [1403.643, 2600.0, 1699.995, 2600.0, 1199.88, 1199.603, 1200.034, 1199.993, 1167.901, 1199.927, 1087.937, 1065.381]}
+   Compiling kinetic-cpu v0.1.1 ($HOME/Projects/openfolie/canopy-lite/crates/kinetic-cpu)
+    Finished `release` profile [optimized] target(s) in 1m 00s
+     Running unittests src/lib.rs ($HOME/.cache/canopy-lite-research/target-cpu-tests/release/deps/kinetic_cpu-0b4c3618122ac987)
+
+running 38 tests
+test fdot::tests::products_do_not_depend_on_their_neighbours ... ok
+test kdot::tests::formats_below_four_bits_match_dequantized_dot ... ok
+test kdot::tests::more_32_value_formats_match_dequantized_dot ... ok
+test kdot::tests::more_32_value_tiles_match_one_row_kernel ... ok
+test kdot::tests::pq2_0_matches_dequantized_dot ... ok
+test kdot::tests::q2_k_and_q3_k_tiles_match_one_row_kernel ... ok
+test kdot::tests::q4_0_matches_dequantized_dot ... ok
+test kdot::tests::q4_0_tile_matches_one_row_kernel ... ok
+test kdot::tests::q4_k_matches_dequantized_dot ... ok
+test kdot::tests::q4_k_tile_matches_one_row_kernel ... ok
+test kdot::tests::q5_0_vnni_matches_avx2_for_every_chunk_tail ... ok
+test kdot::tests::q5_k_matches_dequantized_dot ... ok
+test kdot::tests::q5_k_tile_matches_one_row_kernel ... ok
+test kdot::tests::q6_k_matches_dequantized_dot ... ok
+test kdot::tests::q6_k_tile_matches_one_row_kernel ... ok
+test kdot::tests::q8_0_matches_dequantized_dot ... ok
+test kdot::tests::q8_0_tile_matches_one_row_kernel ... ok
+test kdot::tests::scales_mins_match_reference_unpacking ... ok
+test kernel_input::tests::matmul_multiplies_by_these_values ... ok
+test matmul::tests::batched_values_match_single_tokens ... ok
+test matmul::tests::matmul_many_matches_separate_products ... ok
+test matmul::tests::products_match_the_reference ... ok
+test ops::tests::dots_match_dot ... ok
+test ops::tests::rope_at_zero_is_identity ... ok
+test ops::tests::rope_preserves_pair_norms ... ok
+test ops::tests::softmax_sums_to_one ... ok
+test ops::tests::wide_builds_match_baseline ... ok
+test pool::tests::a_panicking_task_fails_the_job_and_the_pool_carries_on ... ok
+test pool::tests::chunks_and_maps_cover_everything ... ok
+test pool::tests::every_task_runs_once ... ok
+test pool::tests::nested_and_concurrent_jobs_finish ... ok
+test pool::tests::workers_wake_after_parking ... ok
+test q8::tests::blocks_have_their_own_scales ... ok
+test q8k::tests::round_trip_error_is_bounded ... ok
+test q8k::tests::simd_matches_scalar ... ok
+test q8k::tests::zero_block_is_zero ... ok
+test tests::matmul_matches_matvec_per_row ... ok
+test tests::matvec_matches_dense ... ok
+
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
+
+   Doc-tests kinetic_cpu
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+{"time_unix_s": 1797287396.1219792, "ac": 1, "mem_available_kib": 9766288, "swap_used_kib": 0, "swap_in_pages": 0, "swap_out_pages": 0, "memory_psi": ["some avg10=0.00 avg60=0.00 avg300=0.00 total=500", "full avg10=0.00 avg60=0.00 avg300=0.00 total=450"], "package_millicelsius": [59000], "package_throttle_count": 0, "snapshot_cpu_mhz": [1537.958, 574.502, 399.716, 1618.972, 1200.008, 1200.127, 1190.121, 1200.168, 1199.99, 1200.035, 1199.977, 1200.003]}
